@@ -62,15 +62,6 @@
 ![ECR](https://img.shields.io/badge/ECR-FF9900?style=for-the-badge&logo=amazonelasticcontainerregistry&logoColor=white)
 ![Systems Manager](https://img.shields.io/badge/Systems%20Manager-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
-### 🧤 Projects
-| period | project | detail | role | tech stack | link |
-| ------------ | ------------- | ------------- | ------------- | ------------- | ------------- |
-| from July to August 2024 | [Hue R U](https://github.com/Youth-is-the-best)👩🏼‍🎓📋  | Planning/arrangements for students on leave of absence | FE | React.js | [📎](https://youth-client.vercel.app/) |
-| November 2024 | [Snowman Factory](https://github.com/Nune-ddine)☃️🏭  | Digital snowman building game at CAU | FE | React.ts |[📎](https://snowman-factory-develop.netlify.app/) |
-| from March to May 2025 | [Festival Website](https://github.com/LUCAUS2025/LUCAUS-client)🎉🛜 | An official website where you can check performances and various announcements during the university festival period. | FE |React.ts|[📎](https://lucaus.vercel.app/) |
-| from April to June 2025 | [SoulMate](https://github.com/OpenKetchupSource)🧠❤️‍🩹 | Emotion-driven journaling service that offers deep understanding and empathy through AI-powered conversations and heartfelt feedback.| AI, FE | React.ts |[📎](https://withsoulmate.netlify.app/) |
-| from September to December 2026 | [Financial Simulator 💰📈](https://github.com/Financial-Simulation/capstone-backend) | A financial planning simulator for young professionals that models cash flows, estimates the probability of reaching financial goals using Monte Carlo simulations, and supports what-if analysis. | BE, DevOps, Cloud Deployment | Java, Spring Boot, Docker, GitHub Actions, AWS (EC2, ECR, SSM) | [📎](https://fin-simul.netlify.app/) |
-<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jungsunbeen/jungsunbeen/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jungsunbeen/jungsunbeen/output/github-contribution-grid-snake.svg">
